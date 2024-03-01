@@ -5,14 +5,14 @@ import gx
 @[noinit]
 pub struct Ball {
 pub mut:
-	x int
-	y int
+	x f32
+	y f32
 pub:
-	radius int
-	color  gx.Color
+	radius f32
+	color  ColorType
 }
 
-pub fn new_ball(x int, y int, radius int, color gx.Color) !Ball {
+pub fn new_ball(x f32, y f32, radius f32, color ColorType) Ball {
 	return Ball{
 		x: x
 		y: y
